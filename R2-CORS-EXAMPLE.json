@@ -1,9 +1,0 @@
-[
-  {
-    "AllowedOrigins": ["https://YOUR-SITE.netlify.app"],
-    "AllowedMethods": ["GET", "HEAD"],
-    "AllowedHeaders": ["Range", "If-Range", "If-None-Match"],
-    "ExposeHeaders": ["Accept-Ranges", "Content-Range", "Content-Length", "Content-Type", "ETag"],
-    "MaxAgeSeconds": 3600
-  }
-]
