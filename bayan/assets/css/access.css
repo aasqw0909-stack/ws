@@ -1,0 +1,15 @@
+
+#bayan-access-layer{position:fixed;inset:0;z-index:999999;background:rgba(5,19,35,.96);display:grid;place-items:center;padding:18px;overflow:auto;font-family:inherit;color:#172b40}
+.ba-card{width:min(100%,480px);background:#fff;border-radius:24px;padding:clamp(22px,5vw,38px);box-shadow:0 25px 90px #0006;max-height:94vh;overflow:auto}
+.ba-brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}.ba-brand img{width:54px;height:54px;object-fit:contain}.ba-brand b,.ba-brand small{display:block}.ba-brand b{font-size:17px}.ba-brand small{color:#64748b;font-size:12px;margin-top:4px}
+.ba-icon{width:54px;height:54px;border-radius:16px;background:#eaf2f8;color:#0a2540;display:grid;place-items:center;margin-bottom:16px}.ba-icon svg,.ba-google svg,.ba-primary svg{width:22px;height:22px}
+.ba-card h1{font-size:23px;margin:0 0 10px;color:#0a2540}.ba-card p{line-height:1.8;color:#5b6878;font-size:14px}.ba-price{font-size:32px;font-weight:800;color:#0a6b4e;margin:20px 0}.ba-price small{font-size:14px;font-weight:600}
+.ba-card label{display:block;font-size:13px;font-weight:700;margin:12px 0;color:#34465a}.ba-card input{display:block;width:100%;padding:12px;border:1px solid #d6dee7;border-radius:10px;margin-top:7px;font:inherit;background:#fff;color:#182b40}
+.ba-google,.ba-primary,.ba-whatsapp{width:100%;min-height:48px;border-radius:11px;display:flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;margin:10px 0}
+.ba-google{background:#fff;border:1px solid #d6dee7;color:#24364a}.ba-primary{background:#0a654d;color:#fff;border:0}.ba-whatsapp{background:#e8f7ef;color:#126b42;padding:12px}
+.ba-sep{text-align:center;color:#94a3b8;font-size:12px;margin:15px}.ba-link{display:block;margin:12px auto;border:0;background:transparent;color:#126b66;font:inherit;font-weight:700;cursor:pointer}
+.ba-note,.ba-payment{background:#f3f7fa;border:1px solid #e1e9ef;border-radius:13px;padding:14px;margin:16px 0;color:#42566b;font-size:13px;line-height:1.8}.ba-payment ol{padding-right:20px;line-height:2}.ba-status{color:#a33!important;font-size:13px;min-height:20px}
+.ba-locked #app{visibility:hidden}.media-error{color:#a33;background:#fff0f0;padding:12px;border-radius:8px}
+
+.ba-announcements{margin:16px auto;max-width:1200px;padding:14px 18px;background:#eef6f3;border:1px solid #d5e9e0;border-radius:14px;color:#173d32}
+.ba-announcements-title{font-weight:800;margin-bottom:8px}.ba-announcements article{padding:8px 0;border-top:1px solid #d5e9e0}.ba-announcements article p{margin:4px 0;color:#425b53;font-size:13px;line-height:1.7}
