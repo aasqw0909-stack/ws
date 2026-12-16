@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "WAD SHARAF Business Cloud",
+      "hasCanvas": false,
+      "bodyTextLen": 1237,
+      "bodyTextHash": "f8885e9597ccc93d92e6b3383a63dbbcd0f81a3646b9aefa21bb75779c51bade",
+      "bodyTextPrefix": "EN 1 السوق الإدارة التوصيل الذكاء النمو المدينة كل المدن الخرطوم",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "WAD SHARAF Business Cloud",
+      "hasCanvas": false,
+      "bodyTextLen": 1237,
+      "bodyTextHash": "f8885e9597ccc93d92e6b3383a63dbbcd0f81a3646b9aefa21bb75779c51bade",
+      "bodyTextPrefix": "EN 1 السوق الإدارة التوصيل الذكاء النمو المدينة كل المدن الخرطوم",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
